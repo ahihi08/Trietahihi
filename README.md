@@ -1,7 +1,3 @@
-Dưới đây là hệ thống kiến thức trọng tâm phần **Phép biện chứng duy vật (Chương 2)** được tổng hợp theo cấu trúc đề cương ôn thi từ giáo trình:
-
----
-
 ### I. Khái niệm, đặc điểm và vai trò của phép biện chứng duy vật
 * **Định nghĩa:** V.I. Lênin xác định phép biện chứng là *học thuyết về sự phát triển* dưới hình thức hoàn bị nhất, sâu sắc nhất và không phiến diện; vắn tắt hơn là *học thuyết về sự thống nhất của các mặt đối lập* (hạt nhân của phép biện chứng), nghiên cứu mâu thuẫn trong ngay bản chất của các đối tượng và chính là lý luận nhận thức của chủ nghĩa Mác.
 * **Đặc điểm:** Hình thành từ sự thống nhất hữu cơ giữa **thế giới quan duy vật và phương pháp luận biện chứng**, giữa **lý luận nhận thức và lôgích biện chứng**; mọi nguyên lý, quy luật, phạm trù đều được xây dựng trên lập trường duy vật và luận giải trên cơ sở khoa học.
